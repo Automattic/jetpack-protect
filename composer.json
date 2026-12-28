@@ -5,21 +5,21 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-admin-ui": "^0.18.4-alpha",
-		"automattic/jetpack-connection": "^9.25.0-alpha",
-		"automattic/jetpack-ip": "^0.8.2-alpha",
-		"automattic/jetpack-menu-badges": "^0.2.6-alpha",
-		"automattic/jetpack-monitor": "^0.1.2-alpha",
-		"automattic/jetpack-protect-models": "^0.7.8-alpha",
-		"automattic/jetpack-protect-status": "^0.11.5-alpha",
-		"automattic/jetpack-status": "^7.1.5-alpha",
-		"automattic/jetpack-wp-abilities": "^0.3.3-alpha",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.6-alpha"
+		"automattic/jetpack-admin-ui": "^0.18.4",
+		"automattic/jetpack-connection": "^9.25.0",
+		"automattic/jetpack-ip": "^0.8.2",
+		"automattic/jetpack-menu-badges": "^0.2.6",
+		"automattic/jetpack-monitor": "^0.1.2",
+		"automattic/jetpack-protect-models": "^0.7.8",
+		"automattic/jetpack-protect-status": "^0.11.5",
+		"automattic/jetpack-status": "^7.1.5",
+		"automattic/jetpack-wp-abilities": "^0.3.3",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.6"
 	},
 	"require-dev": {
-		"automattic/jetpack-changelogger": "^7.0.7-alpha",
-		"automattic/jetpack-waf": "^0.33.4-alpha",
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/jetpack-changelogger": "^7.0.7",
+		"automattic/jetpack-waf": "^0.33.4",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
