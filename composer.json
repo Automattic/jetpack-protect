@@ -18,7 +18,7 @@
 	},
 	"require-dev": {
 		"automattic/jetpack-changelogger": "^7.0.7",
-		"automattic/jetpack-waf": "^0.33.4",
+		"automattic/jetpack-waf": "^0.33.5-alpha",
 		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
