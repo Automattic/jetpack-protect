@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Format dashboard numbers, such as threat, plugin, and IP address counts, in the site language.
+
 ## [0.9.1] - 2026-12-28
 ### Changed
 - Align the dashboard cards with the SEO overview. [#56490]
