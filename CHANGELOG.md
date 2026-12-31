@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Format dashboard numbers, such as threat, plugin, and IP address counts, in the site language.
+- Scan: Hide the Scan upgrade on sites that cannot buy a plan.
 - Scan: Record upgrade clicks when the link leaves the page.
 
 ## [0.9.1] - 2026-12-28
