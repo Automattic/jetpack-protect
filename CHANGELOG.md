@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Show an upgrade in place of Scan results and settings when a host provides background scanning only.
+- Update package dependencies.
 
 ### Removed
 - Remove obsolete guards and fallbacks.
